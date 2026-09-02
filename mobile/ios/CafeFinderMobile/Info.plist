@@ -58,5 +58,9 @@
     <false/>
     <key>NSAppTransportSecurity</key>
     <dict> <key>NSAllowsArbitraryLoads</key> <true/> </dict>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Cafe Finder uses your location to show cafes near you.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Cafe Finder uses your location to show cafes near you.</string>
   </dict>
 </plist>
