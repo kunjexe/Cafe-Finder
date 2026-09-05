@@ -1,13 +1,15 @@
 """
 Database engine + session setup.
 
-Using SQLite for local development (zero setup, file-based).
-Swap DATABASE_URL to a Postgres connection string for production —
-everything else (models, queries) stays the same since we use SQLAlchemy.
+Reads DATABASE_URL from .env — defaults to SQLite if not set.
+Postgres connection string format: postgresql://user@localhost/dbname
 """
 import os
+from dotenv import load_dotenv
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
+
+load_dotenv()
 
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./cafes.db")
 

@@ -1,5 +1,4 @@
 // Mirrors backend/app/schemas.py — keep these in sync manually for now.
-// (Phase 2+ candidate: generate this from the OpenAPI schema FastAPI already provides at /openapi.json)
 
 export interface CafeSummary {
   place_id: string;
@@ -17,7 +16,7 @@ export interface CafeDetail {
   address: string | null;
   score: number | null;
   blurb: string | null;
-  photo_refs: string[] | null;
+  photo_urls: string[];
   last_scored_at: string | null;
   google_rating: number | null;
   google_review_count: number | null;
@@ -26,4 +25,6 @@ export interface CafeDetail {
 export type RootStackParamList = {
   Map: undefined;
   Detail: { placeId: string };
+  Collections: undefined;
+  CollectionDetail: { collectionId: string; name: string };
 };
